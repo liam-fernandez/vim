@@ -1,0 +1,1 @@
+nnoremap <leader>db :bd<CR>
