@@ -10,4 +10,5 @@ Plug 'vim-airline/vim-airline'
 Plug 'airblade/vim-gitgutter'
 Plug 'tpope/vim-fugitive'
 Plug 'dense-analysis/ale'
+Plug 'fcpg/vim-fahrenheit'
 call plug#end() " automatically executes filetype plugin indent on & syntax on

@@ -21,6 +21,7 @@ highlight SignColumn guibg=NONE ctermbg=NONE
 set laststatus=2
 set noshowmode
 set colorcolumn=80
+highlight ColorColumn guibg=#ffb866 ctermbg=NONE 
 
 " tab / space defaults
 set tabstop=4
